@@ -11,4 +11,4 @@ export const useMovieStore = create<MovieStore>((set) => ({
     movies: [],
     setMovies: (movies) => set({movies}),
     addMoviee: (movie) => set((state) => ({movies: [...state.movies, movie]})),
-})),
+}));
